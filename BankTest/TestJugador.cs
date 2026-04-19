@@ -23,7 +23,8 @@ namespace BankTest
         }
 
         [TestMethod]
-        public void QuitarOro_ReduceCorrectamente()
+        public void QuitarOro_ReduceCorrectamente() // no sé si es error de la práctica pero como no tenemos la función QuitarVida en la clase Jugador y en el test
+                                                    // dice "quitar vida" , he comprobado QuitarOro.
         {
             Jugador j = new Jugador("Ash");
             j.anyadirOro(100);
